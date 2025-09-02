@@ -1,0 +1,5 @@
+{
+  "name": "Simple Book Library",
+  "description": "A simple app to display a collection of books and notes, built with HTML and CSS.",
+  "requestFramePermissions": []
+}
